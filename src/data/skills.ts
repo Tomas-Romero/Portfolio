@@ -13,6 +13,12 @@ import {
   SiSupabase,
   SiFramer,
   SiTurborepo,
+  SiGo,
+  SiFastify,
+  SiDrizzle,
+  SiVitest,
+  SiGithubactions,
+  SiGithubcopilot,
 } from 'react-icons/si'
 import type { Skill } from '../types'
 
@@ -30,7 +36,13 @@ export const skills: Skill[] = [
   { id: 'express', name: 'Express', category: 'backend', icon: SiExpress, level: 70, color: '#A0AEC0' },
   { id: 'postgresql', name: 'PostgreSQL', category: 'backend', icon: SiPostgresql, level: 75, color: '#4169E1' },
   { id: 'supabase', name: 'Supabase', category: 'backend', icon: SiSupabase, level: 70, color: '#3ECF8E' },
+  { id: 'fastify', name: 'Fastify', category: 'backend', icon: SiFastify, level: 60, color: '#A3A3A3' },
+  { id: 'drizzle', name: 'Drizzle', category: 'backend', icon: SiDrizzle, level: 60, color: '#C5F74F' },
+  { id: 'go', name: 'Go', category: 'backend', icon: SiGo, level: 60, color: '#00ADD8' },
   { id: 'python', name: 'Python', category: 'backend', icon: FaPython, level: 65, color: '#3776AB' },
+  { id: 'vitest', name: 'Vitest', category: 'tools', icon: SiVitest, level: 70, color: '#6E9F18' },
+  { id: 'github-actions', name: 'GitHub Actions', category: 'tools', icon: SiGithubactions, level: 65, color: '#2088FF' },
+  { id: 'copilot', name: 'GitHub Copilot', category: 'tools', icon: SiGithubcopilot, level: 75, color: '#8957E5' },
   { id: 'docker', name: 'Docker', category: 'tools', icon: FaDocker, level: 65, color: '#2496ED' },
   { id: 'git', name: 'Git / GitHub', category: 'tools', icon: FaGitAlt, level: 80, color: '#F05032' },
   { id: 'figma', name: 'Figma', category: 'tools', icon: FaFigma, level: 70, color: '#A259FF' },

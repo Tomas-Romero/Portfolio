@@ -36,18 +36,30 @@
   },
   "experience": {
     "title": "Experience",
-    "subtitle": "My professional path, combining freelance work and institutional projects.",
+    "subtitle": "My professional path, combining freelance work with academic and institutional projects.",
     "current": "Current",
     "items": {
       "freelance": {
-        "title": "Full Stack Web Developer",
-        "company": "Freelance — San Rafael, Mendoza, Argentina",
+        "title": "Full Stack Developer",
+        "company": "TARC Tech (own brand, freelance) — San Rafael, Mendoza, Argentina",
         "period": "May 2023 — Present",
         "bullets": {
-          "management": "End-to-end management, design, and implementation of custom websites and web applications for local and international clients.",
+          "management": "Full cycle for clients and my own products: requirements, architecture, UX/UI design, backend, data modeling, testing and continuous deployment.",
+          "kioscontrol": "KiosControl: point-of-sale and management system for small shops, in production with a client. Offline mode with automatic sync, thermal printing, supplier accounts and BI reports. Saves the business 20 to 40 hours a month.",
+          "modasVanina": "Modas Vanina: catalog and admin panel that lets a non-technical owner publish products, generate AI descriptions from photos and post to Facebook and Instagram. 50+ products published, around 10 hours a week saved and a full brand redesign.",
           "gatheringHR": "GatheringHR: website for an HR consultancy built with HTML, JavaScript, Tailwind CSS and Sass, with live job listings from Google Sheets.",
-          "modasVanina": "Modas Vanina: Full Stack development of an online catalog with an admin panel in Next.js and Supabase, with AI-generated descriptions.",
-          "advisory": "Advisory on web architecture, responsive layout, brand/flyer design in Figma, and hosting and domain administration."
+          "products": "Own products: Frakta, a local-first PWA for academic and personal organization, and a freelance management panel with PDF invoicing and an encrypted credential vault.",
+          "advisory": "Direct work with clients, advice on web architecture and Figma design, and management of deployments, hosting, domains and databases."
+        }
+      },
+      "utnMetrics": {
+        "title": "Scrum Master & Developer",
+        "company": "Software Metrics & Estimation — Capstone project, UTN FRSR (team of 3)",
+        "period": "2026",
+        "bullets": {
+          "app": "Web app to estimate, plan and track software projects: backlog, sprints, Planning Poker, defects and metrics, built with Go, HTMX, PostgreSQL and Docker.",
+          "team": "Organized the repository, the sprints and the team's tasks.",
+          "quality": "Test-driven development (TDD and BDD), with continuous integration on GitHub Actions enforcing linting, tests and minimum coverage."
         }
       },
       "utnEmprende": {
@@ -79,7 +91,7 @@
       },
       "data": {
         "title": "Data & Automation",
-        "description": "Python/SQL scripts and systems for data tabulation and analysis, applying Data Analytics tools to real-world problems."
+        "description": "AI models integrated into production software, plus Python/SQL scripts and systems for data tabulation and analysis."
       }
     }
   },
@@ -174,6 +186,11 @@
         "title": "Customer Service",
         "institution": "\"Autoservicio El 52\" Store",
         "period": "March 2020 — November 2023"
+      },
+      "googleSecurity": {
+        "title": "Google Cybersecurity Certificates — Foundations, Manage Security Risks, and Networks",
+        "institution": "Google",
+        "period": "2024"
       },
       "pythonIntro": {
         "title": "Introduction to Programming in Python",

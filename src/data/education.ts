@@ -7,6 +7,7 @@ import {
   Award,
   Terminal,
   Presentation,
+  ShieldCheck,
 } from 'lucide-react'
 import type { EducationItem } from '../types'
 
@@ -38,6 +39,14 @@ export const formalEducation: EducationItem[] = [
 ]
 
 export const additionalTraining: EducationItem[] = [
+  {
+    id: 'google-security',
+    titleKey: 'education.items.googleSecurity.title',
+    institutionKey: 'education.items.googleSecurity.institution',
+    periodKey: 'education.items.googleSecurity.period',
+    type: 'course',
+    icon: ShieldCheck,
+  },
   {
     id: 'python-intro',
     titleKey: 'education.items.pythonIntro.title',

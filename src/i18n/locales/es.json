@@ -36,18 +36,30 @@
   },
   "experience": {
     "title": "Experiencia",
-    "subtitle": "Mi recorrido profesional combinando trabajo freelance y proyectos institucionales.",
+    "subtitle": "Mi recorrido profesional combinando trabajo freelance, proyectos académicos e institucionales.",
     "current": "Actual",
     "items": {
       "freelance": {
-        "title": "Desarrollador Web Full Stack",
-        "company": "Freelance — San Rafael, Mendoza, Argentina",
+        "title": "Desarrollador Full Stack",
+        "company": "TARC Tech (marca propia, freelance) — San Rafael, Mendoza, Argentina",
         "period": "Mayo 2023 — Presente",
         "bullets": {
-          "management": "Gestión, diseño e implementación integral de sitios y aplicaciones web personalizadas para clientes locales e internacionales.",
+          "management": "Ciclo completo para clientes y productos propios: relevamiento, arquitectura, diseño UX/UI, backend, modelado de datos, testing y despliegue continuo.",
+          "kioscontrol": "KiosControl: punto de venta y gestión para comercios, en producción con un cliente. Modo offline con sincronización automática, impresión térmica, cuentas de proveedores y reportes de BI. Le ahorra al comercio entre 20 y 40 horas mensuales.",
+          "modasVanina": "Modas Vanina: catálogo y panel con el que una clienta sin perfil técnico carga productos, genera descripciones con IA a partir de fotos y publica en Facebook e Instagram. Más de 50 productos publicados, unas 10 horas semanales ahorradas y rebranding completo de la marca.",
           "gatheringHR": "GatheringHR: sitio web para una consultora de RR.HH. en HTML, JavaScript, Tailwind CSS y Sass, con vacantes en vivo desde Google Sheets.",
-          "modasVanina": "Modas Vanina: desarrollo Full Stack de un catálogo online con panel de administración en Next.js y Supabase, con descripciones generadas por IA.",
-          "advisory": "Asesoramiento en arquitectura web, maquetación responsiva, diseño de marcas/flyers en Figma y administración de hosting y dominios."
+          "products": "Productos propios: Frakta, una PWA local-first de organización académica y personal, y un panel de gestión freelance con facturación en PDF y bóveda de credenciales cifrada.",
+          "advisory": "Trato directo con los clientes, asesoramiento en arquitectura web y diseño en Figma, y administración de despliegues, hosting, dominios y bases de datos."
+        }
+      },
+      "utnMetrics": {
+        "title": "Scrum Master y desarrollador",
+        "company": "Software Metrics & Estimation — Proyecto integrador, UTN FRSR (equipo de 3)",
+        "period": "2026",
+        "bullets": {
+          "app": "Aplicación web para estimar, planificar y seguir proyectos de software: backlog, sprints, Planning Poker, defectos y métricas, en Go, HTMX, PostgreSQL y Docker.",
+          "team": "Organización del repositorio, los sprints y las tareas del equipo.",
+          "quality": "Desarrollo guiado por tests (TDD y BDD), con integración continua en GitHub Actions que exige linting, tests y cobertura mínima."
         }
       },
       "utnEmprende": {
@@ -79,7 +91,7 @@
       },
       "data": {
         "title": "Datos & Automatización",
-        "description": "Scripts y sistemas en Python/SQL para tabulación de datos y análisis, aplicando herramientas de Data Analytics a problemas reales."
+        "description": "Integración de modelos de IA en producción, además de scripts y sistemas en Python/SQL para tabulación y análisis de datos."
       }
     }
   },
@@ -174,6 +186,11 @@
         "title": "Atención al Cliente",
         "institution": "Comercio \"Autoservicio El 52\"",
         "period": "Marzo 2020 — Noviembre 2023"
+      },
+      "googleSecurity": {
+        "title": "Certificados de Ciberseguridad de Google — Fundamentos, Gestión de riesgos, y Redes",
+        "institution": "Google",
+        "period": "2024"
       },
       "pythonIntro": {
         "title": "Introducción a la Programación en Python",

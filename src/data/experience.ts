@@ -9,9 +9,22 @@ export const experience: ExperienceItem[] = [
     current: true,
     bulletKeys: [
       'experience.items.freelance.bullets.management',
-      'experience.items.freelance.bullets.gatheringHR',
+      'experience.items.freelance.bullets.kioscontrol',
       'experience.items.freelance.bullets.modasVanina',
+      'experience.items.freelance.bullets.gatheringHR',
+      'experience.items.freelance.bullets.products',
       'experience.items.freelance.bullets.advisory',
+    ],
+  },
+  {
+    id: 'utn-metrics',
+    titleKey: 'experience.items.utnMetrics.title',
+    companyKey: 'experience.items.utnMetrics.company',
+    periodKey: 'experience.items.utnMetrics.period',
+    bulletKeys: [
+      'experience.items.utnMetrics.bullets.app',
+      'experience.items.utnMetrics.bullets.team',
+      'experience.items.utnMetrics.bullets.quality',
     ],
   },
   {
