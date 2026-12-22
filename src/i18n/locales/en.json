@@ -14,7 +14,7 @@
   },
   "hero": {
     "greeting": "Hi, I'm",
-    "role": "Full Stack Developer | Software Engineer (in progress)",
+    "role": "Full Stack Developer | Systems Engineer (in progress)",
     "description": "Full Stack Developer passionate about building solid digital products, combining robust backend logic with carefully crafted interfaces.",
     "cta": {
       "projects": "View Projects",
@@ -26,12 +26,12 @@
   "about": {
     "title": "About Me",
     "subtitle": "A bit more about who I am and how I work.",
-    "paragraph": "Full Stack Developer with hands-on experience building custom web solutions for local and international clients, combining robust backend logic with carefully crafted interfaces. Alongside that, I'm completing the final stretch of my Information Systems Engineering degree (UTN). Proactive profile, strongly oriented toward problem solving, self-directed learning, and teamwork.",
+    "paragraph": "Freelance Full Stack Developer since 2023, with both my own products and client systems running in production. I work with AI-assisted development (Claude Code, GitHub Copilot) and integrate AI models into production software. I'm in the 5th and final year of Information Systems Engineering (UTN), with 85% of the degree completed and graduation expected in 2027. C1 English.",
     "facts": {
       "location": { "label": "Location", "value": "San Rafael, Mendoza, Argentina" },
       "experience": { "label": "Experience", "value": "Freelance Full Stack — since May 2023" },
-      "education": { "label": "Education", "value": "Information Systems Engineering (UTN) — 4th year" },
-      "languages": { "label": "Languages", "value": "Spanish (native), English (B2/C1), German (A2)" }
+      "education": { "label": "Education", "value": "Information Systems Eng. (UTN) — 5th year, 85% done, graduating 2027" },
+      "languages": { "label": "Languages", "value": "Spanish (native), English (C1), German (A2)" }
     }
   },
   "experience": {
@@ -45,8 +45,8 @@
         "period": "May 2023 — Present",
         "bullets": {
           "management": "End-to-end management, design, and implementation of custom websites and web applications for local and international clients.",
-          "gatheringHR": "GatheringHR: frontend design and development of a recruitment platform with React, focused on optimizing user flow and interface (UX/UI).",
-          "modasVanina": "Modas Vanina: Full Stack development of an e-commerce platform integrating React, Node.js, and PostgreSQL.",
+          "gatheringHR": "GatheringHR: website for an HR consultancy built with HTML, JavaScript, Tailwind CSS and Sass, with live job listings from Google Sheets.",
+          "modasVanina": "Modas Vanina: Full Stack development of an online catalog with an admin panel in Next.js and Supabase, with AI-generated descriptions.",
           "advisory": "Advisory on web architecture, responsive layout, brand/flyer design in Figma, and hosting and domain administration."
         }
       },
@@ -117,19 +117,19 @@
       },
       "modasVanina": {
         "title": "Modas Vanina",
-        "description": "Price-free online catalog for a clothing and variety store in San Rafael, Mendoza. Customers build a list and reach out via WhatsApp; the owner manages the catalog with photos, AI-generated descriptions, and direct social media publishing."
+        "description": "Price-free online catalog for a shop in San Rafael, Mendoza, with more than 50 products published. The owner runs it from her own panel, with AI-generated descriptions and direct social media publishing, saving her about 10 hours a week."
       },
       "kioscontrol": {
         "title": "KiosControl",
-        "description": "POS and business management system for convenience stores: multi-method checkout, barcode scanning, sold-by-weight items, offline mode, thermal printing, running tabs, and BI reports. Supports multi-tenant deployment for several businesses."
+        "description": "POS and business management system for small shops, live in production with a real client and saving them 20–40 hours a month. Multi-method checkout, sold-by-weight items, offline mode, thermal printing, running tabs, BI reports and a multi-tenant architecture."
       },
       "dashboard": {
         "title": "Dashboard",
-        "description": "Personal control panel to manage freelance projects, clients, credentials, and infrastructure: lightweight CRM, task Kanban, a browser-encrypted credential vault, time tracking, and invoicing with PDF export."
+        "description": "Internal panel for my freelance work: clients, projects with Kanban, quotes, invoicing with PDF export, time tracking, infrastructure renewals and a browser-encrypted credential vault. No public demo: it holds real client data."
       },
       "frakta": {
         "title": "Frakta",
-        "description": "A backend-free SPA for personal and academic organization: schedule, tasks, finances, and shared expenses, all stored in the browser (IndexedDB) for full privacy and offline use."
+        "description": "A backend-free app for academic and personal organization: schedule, courses, tasks, finances, shared expenses, habits and calendar. Data stays in the browser (IndexedDB), it installs as a PWA and works offline."
       },
       "gatheringHR": {
         "title": "GatheringHR",
@@ -137,11 +137,15 @@
       },
       "restoZest": {
         "title": "RestoZest",
-        "description": "Restaurant management system in progress: digital menu, POS, waiter panel, and kitchen display in an offline-first monorepo, with a local hub that keeps service running even without internet."
+        "description": "Multi-tenant restaurant management system, under construction. The admin catalog and pricing, the public digital menu and the waiter app already work; the kitchen display, the POS and offline mode with a local hub are still pending."
+      },
+      "softwareMetrics": {
+        "title": "Software Metrics & Estimation",
+        "description": "Web app to estimate, plan, track and measure software projects: backlog, sprints, Planning Poker, effort, defects, metrics and reports. Capstone for Software Engineering & Quality (UTN, 2026) in a three-person team, as Agile Enabler, with TDD, BDD and CI/CD."
       },
       "proyectoBD": {
-        "title": "Database Project",
-        "description": "Relational database modeling in PostgreSQL for a real business, with a Node.js REST API and a static catalog/admin frontend. Built as a team project."
+        "title": "Advanced Databases Project",
+        "description": "Fashion e-commerce catalog on PostgreSQL, with a Node.js REST API and an admin panel. ACID transactions on catalog operations, query optimization (indexes and EXPLAIN ANALYZE) and backup/restore. Team project."
       }
     }
   },
@@ -152,9 +156,9 @@
     "additionalTitle": "Additional Training",
     "items": {
       "utn": {
-        "title": "Information Systems Engineering (4th Year — Advanced)",
+        "title": "Information Systems Engineering (5th and final year)",
         "institution": "Universidad Tecnológica Nacional (UTN FRSR)",
-        "period": "February 2023 — In progress"
+        "period": "February 2023 — Expected graduation 2027"
       },
       "coderhouseWeb": {
         "title": "Web Development & JavaScript",
@@ -162,7 +166,7 @@
         "period": "March 2023 — September 2023"
       },
       "igcse": {
-        "title": "IGCSE Cambridge — English (B2/C1)",
+        "title": "IGCSE Cambridge — English (C1)",
         "institution": "University of Cambridge",
         "period": "June 2021"
       },

@@ -26,12 +26,12 @@
   "about": {
     "title": "Sobre mí",
     "subtitle": "Un poco más sobre quién soy y cómo trabajo.",
-    "paragraph": "Desarrollador Full Stack con experiencia práctica construyendo soluciones web a medida para clientes locales e internacionales, combinando lógica de backend robusta con interfaces cuidadas. En paralelo, curso el último tramo de Ingeniería en Sistemas de Información (UTN). Perfil proactivo, con fuerte orientación a la resolución de problemas, el aprendizaje autodidacta y la colaboración en equipo.",
+    "paragraph": "Desarrollador Full Stack freelance desde 2023, con sistemas propios y de clientes en producción. Trabajo con desarrollo asistido por IA (Claude Code, GitHub Copilot) e integro modelos de IA en productos en producción. Curso el 5.° y último año de Ingeniería en Sistemas de Información (UTN), con el 85% de la carrera aprobada y egreso estimado en 2027. Inglés C1.",
     "facts": {
       "location": { "label": "Ubicación", "value": "San Rafael, Mendoza, Argentina" },
       "experience": { "label": "Experiencia", "value": "Freelance Full Stack — desde Mayo 2023" },
-      "education": { "label": "Educación", "value": "Ing. en Sistemas de Información (UTN) — 4° año" },
-      "languages": { "label": "Idiomas", "value": "Español (nativo), Inglés (B2/C1), Alemán (A2)" }
+      "education": { "label": "Educación", "value": "Ing. en Sistemas (UTN) — 5.° año, 85% aprobado, egreso 2027" },
+      "languages": { "label": "Idiomas", "value": "Español (nativo), Inglés (C1), Alemán (A2)" }
     }
   },
   "experience": {
@@ -45,8 +45,8 @@
         "period": "Mayo 2023 — Presente",
         "bullets": {
           "management": "Gestión, diseño e implementación integral de sitios y aplicaciones web personalizadas para clientes locales e internacionales.",
-          "gatheringHR": "GatheringHR: diseño y desarrollo frontend de una plataforma de reclutamiento con React, enfocada en optimizar el flujo de usuarios y la interfaz (UX/UI).",
-          "modasVanina": "Modas Vanina: desarrollo Full Stack de una plataforma e-commerce integrando React, Node.js y PostgreSQL.",
+          "gatheringHR": "GatheringHR: sitio web para una consultora de RR.HH. en HTML, JavaScript, Tailwind CSS y Sass, con vacantes en vivo desde Google Sheets.",
+          "modasVanina": "Modas Vanina: desarrollo Full Stack de un catálogo online con panel de administración en Next.js y Supabase, con descripciones generadas por IA.",
           "advisory": "Asesoramiento en arquitectura web, maquetación responsiva, diseño de marcas/flyers en Figma y administración de hosting y dominios."
         }
       },
@@ -117,19 +117,19 @@
       },
       "modasVanina": {
         "title": "Modas Vanina",
-        "description": "Catálogo online sin precios para una tienda de indumentaria y variedades en San Rafael, Mendoza. El cliente arma su lista y consulta por WhatsApp; la dueña administra el catálogo con fotos, descripciones generadas por IA y publicación directa a redes."
+        "description": "Catálogo online sin precios para un comercio de San Rafael, Mendoza, con más de 50 productos publicados. La clienta lo administra desde su panel, con descripciones generadas por IA y publicación directa a redes: le ahorra unas 10 horas por semana."
       },
       "kioscontrol": {
         "title": "KiosControl",
-        "description": "Sistema POS y gestión comercial para kioscos: cobro multi-método, lector de código de barras, venta por peso, modo offline, impresión térmica, cuentas corrientes y reportes de BI. Soporta despliegue multi-tenant para varios comercios."
+        "description": "Sistema POS y de gestión para kioscos, en producción con un cliente real: le ahorra entre 20 y 40 horas por mes. Cobro multi-método, venta por peso, modo offline, impresión térmica, cuentas corrientes, reportes de BI y arquitectura multi-tenant."
       },
       "dashboard": {
         "title": "Dashboard",
-        "description": "Panel de control personal para gestionar proyectos freelance, clientes, credenciales e infraestructura: CRM liviano, Kanban de tareas, bóveda de credenciales cifrada en el navegador, time tracking y facturación con exportación a PDF."
+        "description": "Panel interno de mi trabajo freelance: clientes, proyectos con Kanban, presupuestos, facturación con PDF, time tracking, vencimientos de infraestructura y una bóveda de credenciales cifrada en el navegador. Sin demo pública: maneja datos reales de clientes."
       },
       "frakta": {
         "title": "Frakta",
-        "description": "SPA de organización personal y académica sin backend: horario, tareas, finanzas y gastos compartidos, todo guardado en el navegador (IndexedDB) para privacidad total y uso offline."
+        "description": "App de organización académica y personal sin backend: horario, materias, tareas, finanzas, gastos compartidos, hábitos y calendario. Los datos quedan en el navegador (IndexedDB), es instalable como PWA y funciona sin conexión."
       },
       "gatheringHR": {
         "title": "GatheringHR",
@@ -137,11 +137,15 @@
       },
       "restoZest": {
         "title": "RestoZest",
-        "description": "Sistema de gestión gastronómica en desarrollo: menú digital, POS, panel de mozos y pantalla de cocina en un monorepo offline-first, con un hub local que mantiene el servicio funcionando aunque se corte internet."
+        "description": "Sistema de gestión gastronómica multi-tenant, en construcción. Ya funcionan el catálogo y los precios desde el panel, el menú digital público y la app de mozos; la pantalla de cocina, la caja y el modo offline con hub local todavía están pendientes."
+      },
+      "softwareMetrics": {
+        "title": "Software Metrics & Estimation",
+        "description": "Aplicación web para estimar, planificar, seguir y medir proyectos de software: backlog, sprints, Planning Poker, esfuerzo, defectos, métricas y reportes. Trabajo integrador de Ingeniería y Calidad de Software (UTN, 2026) en equipo de tres, como Agile Enabler, con TDD, BDD y CI/CD."
       },
       "proyectoBD": {
-        "title": "Proyecto Base de Datos",
-        "description": "Modelado de base de datos relacional en PostgreSQL para un negocio real, con API REST en Node.js y frontend estático de catálogo y administración. Trabajo realizado en equipo."
+        "title": "Proyecto de Bases de Datos Avanzadas",
+        "description": "Catálogo e-commerce de moda sobre PostgreSQL, con API REST en Node.js y panel de administración. Transacciones ACID en las operaciones del catálogo, optimización de consultas (índices y EXPLAIN ANALYZE) y backup/restore. Trabajo en equipo."
       }
     }
   },
@@ -152,9 +156,9 @@
     "additionalTitle": "Formación Adicional",
     "items": {
       "utn": {
-        "title": "Ingeniería en Sistemas de Información (4° Año — Avanzado)",
+        "title": "Ingeniería en Sistemas de Información (5.° año — último)",
         "institution": "Universidad Tecnológica Nacional (UTN FRSR)",
-        "period": "Febrero 2023 — En curso"
+        "period": "Febrero 2023 — Egreso estimado 2027"
       },
       "coderhouseWeb": {
         "title": "Desarrollador Web y JavaScript",
@@ -162,7 +166,7 @@
         "period": "Marzo 2023 — Septiembre 2023"
       },
       "igcse": {
-        "title": "IGCSE Cambridge — Inglés (B2/C1)",
+        "title": "IGCSE Cambridge — Inglés (C1)",
         "institution": "University of Cambridge",
         "period": "Junio 2021"
       },

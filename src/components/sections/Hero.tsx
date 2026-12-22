@@ -22,8 +22,8 @@ export function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null)
 
   const cvUrl = i18n.language.startsWith('en')
-    ? '/assets/cv-tomas-romero-en.pdf'
-    : '/assets/cv-tomas-romero.pdf'
+    ? '/assets/CV_Tomas_Romero_EN.pdf'
+    : '/assets/CV_Tomas_Romero_ES.pdf'
 
   const handlePlay = () => {
     const video = videoRef.current

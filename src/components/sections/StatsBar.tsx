@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next'
 const stats = [
   { target: 3, prefix: '+', labelKey: 'stats.experience' },
   {target: 5, prefix: '+', labelKey: 'stats.clients'},
-  { target: 7, prefix: '', labelKey: 'stats.projects' },
+  { target: 10, prefix: '', labelKey: 'stats.projects' },
   { target: 9, prefix: '+', labelKey: 'stats.training' },
   
 ]

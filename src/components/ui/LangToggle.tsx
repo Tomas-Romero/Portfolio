@@ -4,7 +4,7 @@ export function LangToggle() {
   const { i18n, t } = useTranslation()
 
   const toggleLanguage = () => {
-    const next = i18n.language === 'es' ? 'en' : 'es'
+    const next = i18n.language.startsWith('es') ? 'en' : 'es'
     i18n.changeLanguage(next)
   }
 
@@ -16,7 +16,7 @@ export function LangToggle() {
                  border border-border text-xs font-mono font-semibold text-text-secondary
                  hover:border-accent hover:text-accent transition-colors duration-300"
     >
-      {i18n.language === 'es' ? 'EN' : 'ES'}
+      {i18n.language.startsWith('es') ? 'EN' : 'ES'}
     </button>
   )
 }
